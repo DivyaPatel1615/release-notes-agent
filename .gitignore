@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# release-notes-agent: run logs and generated notes (examples/ keeps the curated evidence)
+logs/
+release_notes.md

@@ -1,0 +1,29 @@
+id                   tags                       exit    prs   verify wall_s  tokens gh_calls pages error                                                       
+flask-minor          3.0.3..3.1.0               0       55    PASS   22.821  3081   167      -     -                                                           
+flask-patch          3.1.0..3.1.1               0       12    PASS   8.003   880    37       -     -                                                           
+flask-major          2.3.3..3.0.0               0       23    PASS   11.592  1787   74       -     -                                                           
+requests-patch       v2.32.2..v2.32.3           0       3     PASS   5.014   400    9        -     -                                                           
+requests-minor       v2.31.0..v2.32.0           0       63    PASS   22.901  3526   132      -     -                                                           
+click-patch          8.1.7..8.1.8               0       25    PASS   13.683  1610   87       -     -                                                           
+fastapi-squash       0.115.0..0.115.2           0       40    PASS   14.062  3332   86       -     -                                                           
+httpx-patch          0.27.0..0.27.2             0       34    PASS   8.538   1971   37       -     -                                                           
+ruff-big             0.6.0..0.6.1               0       14    PASS   6.555   1147   17       -     -                                                           
+numpy-backport       v2.1.0..v2.1.1             0       10    PASS   6.991   1042   25       -     -                                                           
+rails-stable         v7.2.0..v7.2.1             0       43    PASS   34.569  2883   104      -     -                                                           
+django-no-gh-merge   5.1..5.1.1                 0       0     PASS   4.528   -      31       -     -                                                           
+jq-prefixed          jq-1.7..jq-1.7.1           0       56    PASS   12.868  3594   71       -     -                                                           
+tokio-prefixed       tokio-1.40.0..tokio-1.41.0 0       44    PASS   11.179  3405   47       -     -                                                           
+mdbook-patch         v0.4.40..v0.4.41           0       14    PASS   9.237   1124   36       -     -                                                           
+got-few              v14.4.0..v14.4.1           0       0     PASS   2.319   -      5        -     -                                                           
+pydantic-patch       v2.9.0..v2.9.1             0       6     PASS   8.001   625    16       -     -                                                           
+express-unprefixed   4.21.0..4.21.1             0       2     PASS   4.762   409    5        -     -                                                           
+express-wrong-style  v4.21.0..v4.21.1           1       -     -      0.535   -      1        -     HTTPError('422 Client Error: Unprocessable Entity for url: h
+ghcli-patch          v2.60.0..v2.60.1           0       1     PASS   4.809   290    5        -     -                                                           
+deno-patch           v2.0.0..v2.0.1             0       62    PASS   13.141  3468   65       -     -                                                           
+ripgrep-patch        14.1.0..14.1.1             0       20    PASS   10.045  1228   59       -     -                                                           
+flask-reversed       3.1.0..3.0.3               0       0     PASS   1.603   -      3        -     -                                                           
+flask-same-tag       3.1.0..3.1.0               0       0     PASS   1.551   -      3        -     -                                                           
+flask-missing-tag    3.0.3..v99.0.0             1       -     -      0.953   -      2        -     HTTPError('422 Client Error: Unprocessable Entity for url: h
+missing-repo         1.0..2.0                   1       -     -      0.445   -      1        -     LookupError('404 Not Found: /repos/pallets/no-such-repo-xyz/
+
+results: logs/results_20261203T010902.json
