@@ -3,11 +3,12 @@
 Given a public GitHub repo and two tags, produces release notes that name every merged pull
 request between them (number, title, link), verified against the GitHub API.
 
-## Run it (Python 3.11)
+## Run it (Python 3.11; works in bash and PowerShell)
 
-```bash
+```
 pip install -r requirements.txt
-printf 'GITHUB_TOKEN=...\nGEMINI_API_KEY=...\n' > .env     # your own keys; .env is gitignored
+cp .env.example .env
+# now open .env and replace the two placeholders with your GitHub token and Gemini API key
 python agent.py pallets/flask 3.0.3 3.1.0 -o release_notes.md
 ```
 
